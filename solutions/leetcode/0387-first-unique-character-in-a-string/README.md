@@ -14,7 +14,7 @@
 
 | Language | Source Code | Date Solved | Runtime | Memory |
 |:---|:---|:---|:---|:---|
-| Java | [solution.java](solution.java) | 2026-12-21 | 0 ms | 41.6 MB |
+| Java | [solution.java](solution.java) | 2026-12-21 | 0 ms | 41.8 MB |
 | unknown | [solution.txt](solution.txt) | 2026-11-26 | — | — |
 
 ## Approach
@@ -29,4 +29,4 @@
 ## Performance
 
 - **Runtime**: 0 ms
-- **Memory**: 41.6 MB
+- **Memory**: 41.8 MB
