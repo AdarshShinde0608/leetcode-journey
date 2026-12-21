@@ -11,7 +11,7 @@ class Solution {
 
         int index=0;
         for (char c : s.toCharArray()) {
-            if (map.get(c) < 2) {
+            if (map.get(c) == 2) {
                 return index;
             }
             index++;
