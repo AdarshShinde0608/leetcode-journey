@@ -4,9 +4,9 @@
 |-------|-------|
 | **Problem #** | 387 |
 | **Difficulty** | Easy |
-| **Language** | unknown |
+| **Language** | Java |
 | **Topics** | Hash Table, String, Queue, Counting |
-| **Date Solved** | 2026-11-26 |
+| **Date Solved** | 2026-12-21 |
 | **Platform** | LeetCode |
 | **LeetCode** | [Link](https://leetcode.com/problems/first-unique-character-in-a-string/) |
 
@@ -14,7 +14,7 @@
 
 | Language | Source Code | Date Solved | Runtime | Memory |
 |:---|:---|:---|:---|:---|
-| Java | [solution.java](solution.java) | 2026-11-26 | 31 ms | 46.7 MB |
+| Java | [solution.java](solution.java) | 2026-12-21 | 0 ms | 41.6 MB |
 | unknown | [solution.txt](solution.txt) | 2026-11-26 | — | — |
 
 ## Approach
@@ -25,3 +25,8 @@
 
 - **Time**: O(?)
 - **Space**: O(?)
+
+## Performance
+
+- **Runtime**: 0 ms
+- **Memory**: 41.6 MB
