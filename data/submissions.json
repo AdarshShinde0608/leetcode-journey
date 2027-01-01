@@ -1316,5 +1316,28 @@
     "runtime_percentile": null,
     "memory_percentile": null,
     "code": "import java.util.HashMap;\nimport java.util.Map;\n\nclass Solution {\n    public int firstUniqChar(String s) {\n        Map<Character, Integer> map = new HashMap<>();\n\n        for (char c : s.toCharArray()) {\n            map.put(c, map.getOrDefault(c, 0) + 1);\n        }\n\n        int index=0;\n"
+  },
+  {
+    "submission_id": "runcode_1798799336.5003674_plEVDgU0wd",
+    "problem": {
+      "id": 56,
+      "title": "Merge Intervals",
+      "slug": "merge-intervals",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Sorting",
+        "Quicksort"
+      ],
+      "url": "https://leetcode.com/problems/merge-intervals/"
+    },
+    "language": "java",
+    "status": "Accepted",
+    "submitted_at": "2027-01-01T10:28:59Z",
+    "runtime": "0 ms",
+    "memory": "42.7 MB",
+    "runtime_percentile": null,
+    "memory_percentile": null,
+    "code": "class Solution {\n    public int[][] merge(int[][] intervals) {\n        \n        return intervals;\n    }\n\n}"
   }
 ]
